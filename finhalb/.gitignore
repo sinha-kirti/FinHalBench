@@ -1,0 +1,16 @@
+cat > .gitignore << 'EOF'
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.DS_Store
+
+node_modules/
+
+.cache/
+
+docker-data/
+models/
+checkpoints/
+EOF

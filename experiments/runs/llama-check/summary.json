@@ -1,0 +1,16 @@
+{
+  "num_cases": 4,
+  "exact_match_rate": 0.0,
+  "average_f1": 0.21901709401709402,
+  "hallucination_rate": 0.0,
+  "average_recall_at_k": 1.0,
+  "average_precision_at_k": 0.5,
+  "top_k": 2,
+  "model_family": "llama",
+  "available_families": [
+    "chatgpt",
+    "llama",
+    "claude"
+  ],
+  "temperature": 0.2
+}

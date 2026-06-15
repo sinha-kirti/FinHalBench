@@ -1,0 +1,48 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: finhalb-postgres
+    environment:
+      POSTGRES_DB: finhalb
+      POSTGRES_USER: finhalb
+      POSTGRES_PASSWORD: finhalb
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  api:
+    build:
+      context: .
+      dockerfile: docker/backend.Dockerfile
+    container_name: finhalb-api
+    environment:
+      DATABASE_URL: postgresql+psycopg2://finhalb:finhalb@postgres:5432/finhalb
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - ./:/app
+      - benchmark_outputs:/app/experiments/runs
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgres
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/frontend.Dockerfile
+    container_name: finhalb-frontend
+    environment:
+      FINHALB_API_URL: http://api:8000
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - ./:/app
+      - benchmark_outputs:/app/experiments/runs
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+
+volumes:
+  postgres_data:
+  benchmark_outputs:

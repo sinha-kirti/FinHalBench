@@ -1,0 +1,4 @@
+benchmark:
+  dataset: experiments/sample_benchmark.json
+  output_dir: experiments/runs/sample
+  top_k: 3

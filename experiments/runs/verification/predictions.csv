@@ -1,0 +1,5 @@
+question_id,question,prediction,gold_answer,exact_match,f1,hallucinated,retrieved_doc_ids,retrieved_scores
+q1,Where is Acme Corp headquartered?,The company is headquartered in New York.,New York,False,0.22222222222222224,False,"['acme-10k', 'beta-10q', 'gamma-10k']","[1.1349396529742064, 0.0324447825551033, -0.016642418503761292]"
+q2,What revenue did Acme Corp report for 2024?,"Acme Corp reported revenue of $1,000,000 for 2024.","$1,000,000",False,0.2222222222222222,False,"['acme-10k', 'beta-10q', 'gamma-10k']","[1.5234553797970853, -0.021737998723983763, -0.02927263006567955]"
+q3,Why did Beta LLC reduce expenses?,Beta LLC reduced operating expenses by 8% due to automation investments.,automation investments,False,0.15384615384615385,False,"['beta-10q', 'gamma-10k', 'acme-10k']","[0.8039803425548483, 0.024585159122943876, -0.03406597003340721]"
+q4,What risk did Gamma Inc disclose?,Gamma Inc filed Form 10-K and disclosed market volatility as a primary risk factor.,market volatility,False,0.25,False,"['gamma-10k', 'beta-10q', 'acme-10k']","[0.9609517666235086, 0.1839624833272404, -0.00014852173626422882]"

@@ -1,0 +1,7 @@
+{
+  "num_cases": 4,
+  "exact_match_rate": 0.0,
+  "average_f1": 0.21207264957264957,
+  "hallucination_rate": 0.0,
+  "top_k": 3
+}

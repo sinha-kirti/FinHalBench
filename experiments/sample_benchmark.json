@@ -1,0 +1,42 @@
+{
+  "documents": [
+    {
+      "doc_id": "acme-10k",
+      "text": "Acme Corp reported revenue of $1,000,000 for 2024. The company is headquartered in New York. Its operating margin improved by 2 percentage points."
+    },
+    {
+      "doc_id": "beta-10q",
+      "text": "Beta LLC reduced operating expenses by 8% due to automation investments. The filing notes continued supply chain risk in Asia."
+    },
+    {
+      "doc_id": "gamma-10k",
+      "text": "Gamma Inc filed Form 10-K and disclosed market volatility as a primary risk factor. The company maintained strong cash reserves."
+    }
+  ],
+  "cases": [
+    {
+      "question_id": "q1",
+      "question": "Where is Acme Corp headquartered?",
+      "gold_answer": "New York",
+      "doc_ids": ["acme-10k"]
+    },
+    {
+      "question_id": "q2",
+      "question": "What revenue did Acme Corp report for 2024?",
+      "gold_answer": "$1,000,000",
+      "doc_ids": ["acme-10k"]
+    },
+    {
+      "question_id": "q3",
+      "question": "Why did Beta LLC reduce expenses?",
+      "gold_answer": "automation investments",
+      "doc_ids": ["beta-10q"]
+    },
+    {
+      "question_id": "q4",
+      "question": "What risk did Gamma Inc disclose?",
+      "gold_answer": "market volatility",
+      "doc_ids": ["gamma-10k"]
+    }
+  ]
+}
